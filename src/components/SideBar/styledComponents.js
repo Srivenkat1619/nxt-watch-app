@@ -12,7 +12,7 @@ export const SidebarContainer = styled.div`
   flex-shrink: 0;
 
   @media (max-width: 767px) {
-    display: none; /* Auto-hide sidebar layout on mobile screens per spec */
+    display: none;
   }
 `
 

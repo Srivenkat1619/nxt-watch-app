@@ -39,6 +39,61 @@ export const ProfileImage = styled.img`
     display: none;
   }
 `
+export const HamburgerIconButton = styled.button`
+  background: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  @media screen and (min-width: 768px) {
+    display: none;
+  }
+`
+
+export const MobileMenuContainer = styled.div`
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  background-color: ${props => (props.isDarkMode ? '#181818' : '#ffffff')};
+  padding: 20px;
+`
+
+export const CloseButton = styled.button`
+  align-self: flex-end;
+  background: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 10px;
+`
+
+export const NavLinksList = styled.ul`
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+`
+
+export const NavLinkItem = styled.li`
+  display: flex;
+  align-items: center;
+  width: 100vw;
+  padding: 10px 0 10px 30%;
+  margin-bottom: 10px;
+`
+
+export const NavLinkText = styled.p`
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: bold;
+  color: ${props => (props.isDarkMode ? '#ffffff' : '#1e293b')};
+  margin-left: 20px;
+  text-decoration: none;
+`
 
 export const LogoutTriggerWrapper = styled.div`
   display: flex;

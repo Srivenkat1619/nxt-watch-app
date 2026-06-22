@@ -4,6 +4,7 @@ export const HomeBgContainer = styled.div`
   min-height: 100vh;
   background-color: ${props => (props.isDarkMode ? '#181818' : '#f9f9f9')};
   font-family: 'Roboto';
+  overflow-x: hidden;
 `
 
 export const HomeBodyWrapper = styled.div`
@@ -36,6 +37,7 @@ export const PremiumBannerContainer = styled.div`
   padding: 24px;
   width: 100%;
   height: 200px;
+  box-sizing: border-box;
 `
 
 export const BannerTextContent = styled.div`
@@ -76,11 +78,12 @@ export const CloseBannerButton = styled.button`
 export const SearchInputContainer = styled.div`
   display: flex;
   align-items: center;
-  margin: 24px;
+  margin: 24px auto;
   border: 1px solid ${props => (props.isDarkMode ? '#424242' : '#cccccc')};
-  width: 100%;
+  width: 90%;
   max-width: 450px;
   background-color: ${props => (props.isDarkMode ? '#0f0f0f' : '#ffffff')};
+  box-sizing: border-box;
 `
 
 export const SearchInputField = styled.input`
